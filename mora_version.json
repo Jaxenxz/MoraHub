@@ -1,0 +1,10 @@
+{
+  "latestVersion": "1.0.2",
+  "minLoaderVersion": "1.0.2",
+  "maintenance": false,
+  "maintenanceMessage": "Mora Hub กำลังปิดปรับปรุงชั่วคราว กรุณารอประกาศใน Discord Mora Hub ครับ",
+  "forceKickOnUpdate": false,
+  "changelog": "v1.0.2",
+  "scriptUrl": "https://raw.githubusercontent.com/Jaxenxz/MoraHub/main/AutoFish_NativeSoutherner.luau",
+  "discordInvite": "https://discord.gg/9HrvHZueg"
+}
